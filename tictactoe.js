@@ -113,11 +113,11 @@ function displayWinner()
     const resultContainer = document.querySelector('#result');
     const headingMsg = document.createElement('h1');
     if(winner === 'x')
-        headingMsg.textContent = "You Won!";
+        headingMsg.textContent = "You just Won!";
     else if(winner == 'o')
-        headingMsg.textContent = "You lost!";
+        headingMsg.textContent = "You just lost!";
     else
-        headingMsg.textContent = "It is a Tie!";
+        headingMsg.textContent = "You tied!";
 
     resultContainer.appendChild(headingMsg);
 
